@@ -1,0 +1,13 @@
+{
+ "_aciklama": "arama = akakce arama terimi | eslesme = urun adinda GECMESI gereken metin | hatali = eslesmemesi gereken metinler | maliyet_tl = bizim alis fiyatimiz (bilinmiyorsa null) | dogrulandi = eslesme elle teyit edildi mi",
+ "ORNEK-KART-30": {
+  "arama": "ornek urun 30 kapsül",
+  "eslesme": "Örnek Ürün 30 Kapsül",
+  "hatali": [
+   "2'li",
+   "3'lü"
+  ],
+  "maliyet_tl": null,
+  "dogrulandi": false
+ }
+}

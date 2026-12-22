@@ -1,0 +1,7 @@
+# Mağazaya ait özel veriler: bu depo herkese açık, buraya girmesin
+urunler.json
+fiyat_gecmisi.json
+alis_kayitlari.csv
+rapor/
+.ase_*
+__pycache__/
