@@ -1,0 +1,114 @@
+{
+ "_aciklama": "arama = akakce arama terimi | eslesme = urun adinda GECMESI gereken metin | hatali = eslesmemesi gereken metinler | dogrulandi = eslesme elle teyit edildi mi | alis fiyatlari burada DEGIL, maliyetler.json icinde (git disi)",
+ "NTF-TOTAL-30": {
+  "arama": "nutrof total 30 kapsül",
+  "eslesme": "Nutrof Total 30 Kapsül",
+  "hatali": [
+   "2'li",
+   "3'lü",
+   "5 adet"
+  ],
+  "dogrulandi": true
+ },
+ "SIG-TRIPLE-120": {
+  "arama": "signal üçlü koruma diş macunu",
+  "eslesme": "Üçlü Koruma",
+  "hatali": [
+   "3 Adet",
+   "6 Adet",
+   "4 Adet",
+   "5 Adet",
+   "12",
+   "2 Adet",
+   "Paket",
+   "'li",
+   "'lü"
+  ],
+  "dogrulandi": false,
+  "not": "Akakce eslesmesi 50 ml, bizim kart 120 ml. Kiyas gecersiz."
+ },
+ "SUD-BERBERINE-30": {
+  "arama": "suda berberine plus",
+  "eslesme": "Berberine Plus 30",
+  "hatali": [],
+  "dogrulandi": true
+ },
+ "FIX-PLUS-40": {
+  "arama": "fixodent plus 40 gr",
+  "eslesme": "Fixodent Plus Güçlü Isırık 40 gr",
+  "hatali": [
+   "Adet",
+   "'li",
+   "'lü",
+   "Gıda Bariyeri",
+   "Beyazlatıcı",
+   "Extra"
+  ],
+  "dogrulandi": false,
+  "not": "Hangi cesit oldugu (Guclu Isirik / En Iyi Tutus) teyit edilmedi."
+ },
+ "HHS-CARNITINE-30": {
+  "arama": "hhs l-carnitine lepidium",
+  "eslesme": "Carnitine Lepidium",
+  "hatali": [],
+  "dogrulandi": true
+ },
+ "MEF-TR-100G-5": {
+  "arama": "mehmet efendi türk kahvesi 100 gr",
+  "eslesme": "Mehmet Efendi Türk Kahvesi 100 gr",
+  "hatali": [
+   "500",
+   "250"
+  ],
+  "dogrulandi": false
+ },
+ "SUD-COLLAGEN-90": {
+  "arama": "suda collagen multiform 90",
+  "eslesme": "Collagen Multiform",
+  "hatali": [
+   "36 Tablet",
+   "30 Tablet"
+  ],
+  "dogrulandi": false
+ },
+ "NUX-HUILE-100": {
+  "arama": "nuxe huile prodigieuse 100 ml",
+  "eslesme": "Huile Prodigieuse",
+  "hatali": [
+   "Floral",
+   "Neroli",
+   "Or ",
+   "50 ml",
+   "Set",
+   "Riche"
+  ],
+  "dogrulandi": false
+ },
+ "OCN-KRILL-500-30": {
+  "arama": "ocean krill yağı 500 mg",
+  "eslesme": "Krill",
+  "hatali": [],
+  "dogrulandi": false
+ },
+ "NTX-D3K2-SPRAY-30": {
+  "arama": "nutraxin vitamin d3 k2 sprey",
+  "eslesme": "D3 K2",
+  "hatali": [],
+  "dogrulandi": false
+ },
+ "NTX-OMEGA3-2000": {
+  "arama": "nutraxin omega 3 2000 mg",
+  "eslesme": "Omega 3",
+  "hatali": [],
+  "dogrulandi": false
+ },
+ "SAMB-KIDS-60": {
+  "arama": "sambucol kids",
+  "eslesme": "Sambucol",
+  "hatali": [
+   "Drops",
+   "20 Ml"
+  ],
+  "dogrulandi": false
+ }
+}

@@ -1,0 +1,6 @@
+# Özel veriler: bu depo herkese açık, bunlar asla gönderilmez
+ozel.env
+maliyetler.json
+fiyat_gecmisi.json
+rapor/
+__pycache__/
