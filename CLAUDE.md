@@ -24,11 +24,11 @@ grep -n '^## ' design-md/<slug>/DESIGN.md
 npx -y @google/design.md lint design-md/<slug>/DESIGN.md
 ```
 
-Lint has many existing findings (41 files report errors, all of them unitless dimensions such as `letterSpacing: 0`), so compare a file's results before and after your edit instead of aiming for zero.
+Lint has many existing findings (44 files report errors, all of them unitless dimensions such as `letterSpacing: 0`), so compare a file's results before and after your edit instead of aiming for zero.
 
 The exit code is 0 even when the front matter could not be read, in which case nothing was checked. Watch for these two warnings:
 
-- `Nested mappings are not allowed...`: invalid YAML, caused by an unquoted `description` containing `: `. Affects `elevenlabs`, `raycast` and `supabase`. Quote such descriptions.
+- `Nested mappings are not allowed...`: invalid YAML, usually caused by an unquoted value containing `: ` (quote it) or a stray line in the front matter (remove it).
 - `No YAML content found`: the file uses the older format described below.
 
 ## Structure
